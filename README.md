@@ -81,7 +81,7 @@ Join the [Discord](https://discord.gg/WbVkArHDrs) and open a ticket.
 
 | Software | Version | Updated | What changed |
 |---|---|---|---|
-| Warzone & BO7 | v1.0.8 | 2026-12-13 | Skeleton fix for the latest patch, extra logging for visible check. |
+| Warzone & BO7 | v1.0.9 | 2026-12-13 | Added Battle.net support. Pick Steam or Battle.net in Misc Display Platform, then restart COD. |
 | FN | v1.0.14 | 2026-12-12 | - Added web menu for main PC |
 | Launcher | v1.0.19 | 2026-11-28 | Bug fixes. |
 
