@@ -81,7 +81,7 @@ Join the [Discord](https://discord.gg/WbVkArHDrs) and open a ticket.
 
 | Software | Version | Updated | What changed |
 |---|---|---|---|
-| Warzone & BO7 | v1.0.9 | 2026-12-13 | Added Battle.net support. Pick Steam or Battle.net in Misc Display Platform, then restart COD. |
+| Warzone & BO7 | v1.0.10 | 2026-12-13 | Added Battle.net support. COD asks Steam or Battle.net when it starts (Enter keeps your last pick). |
 | FN | v1.0.14 | 2026-12-12 | - Added web menu for main PC |
 | Launcher | v1.0.19 | 2026-11-28 | Bug fixes. |
 
