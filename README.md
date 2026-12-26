@@ -83,7 +83,7 @@ Join the [Discord](https://discord.gg/WbVkArHDrs) and open a ticket.
 |---|---|---|---|
 | Warzone & BO7 | v1.0.10 | 2026-12-13 | Added Battle.net support. COD asks Steam or Battle.net when it starts (Enter keeps your last pick). |
 | FN | v1.0.15 | 2026-12-21 | Updated to latest game patch |
-| Launcher | v1.0.21 | 2026-12-25 | Bug fixes. |
+| Launcher | v1.0.22 | 2026-12-26 | Bug fixes. |
 
 _This table updates by itself whenever a new version is released._
 <!-- versions:end -->
